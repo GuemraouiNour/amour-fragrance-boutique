@@ -1,7 +1,9 @@
 # AMOUR
 - [x] Créer l’accueil éditorial et le catalogue de démonstration sans prix inventés.
 - [x] Intégrer le lien officiel Instagram @amour_niger et vérifier l’accès public (bloqué par Instagram).
-- [ ] Remplacer les exemples par les produits réels — en attente de 5 à 10 captures lisibles du propriétaire avec photo, nom et prix.
+- [x] Ajouter le premier vrai parfum : Sense Laverne, 85 000 F CFA, 75 ml, pour femme, avec sa photo officielle et ses notes verified.
+- [ ] Ajouter les autres parfums réels au fur et à mesure de la liste fournie (nom + prix) — en attente du reste de la liste du propriétaire.
+- [ ] Dépublier les trois exemples de démonstration dès que les références réelles sont suffisantes.
 - [x] Préparer les pages À propos, Services, Contact, FAQ, Conditions générales et les fiches parfums.
 - [x] Activer le catalogue persistant et sa mise à jour sécurisée via l’éditeur de données Lovable Cloud ; instructions dans CATALOGUE.md.
 - [x] Vérifier la recherche, les fiches, les liens WhatsApp et le formulaire de contact sur mobile et ordinateur ; 8 tests passent.

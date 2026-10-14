@@ -9,6 +9,8 @@ Pour chaque parfum réel, ajoutez une ligne ou modifiez une ligne existante :
 - `price_fcfa` : prix entier en FCFA, sans espaces. Laissez vide s’il n’est pas confirmé.
 - `volume_ml`, `description`, `notes`, `category` : informations vérifiées uniquement. Catégories autorisées : `homme`, `femme`, `unisexe`. Laissez vide si inconnu.
 - `image_url` : adresse HTTPS de la vraie photo du produit. Vous pouvez fournir les photos dans le chat pour les intégrer. `image_key` vaut `rose`, `gold` ou `red` uniquement pour les illustrations de démonstration.
+
+Quand une photo est reprise d’un site de la marque ou d’un revendeur (par exemple la photo officielle de Sense Laverne, reprise du site Laverne), elle reste la propriété de son auteur : utilisez-la comme visuel provisoire et remplacez-la par vos propres photos ou par une autorisation écrite du fournisseur.
 - `stock` : quantité réelle ; `0` pour indisponible ; vide si à confirmer.
 - `is_demo` : gardez activé pour les exemples ; désactivez uniquement pour un vrai produit vérifié, avec sa vraie photo.
 - `published` : activez pour rendre la ligne visible aux visiteurs.
