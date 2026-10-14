@@ -10,7 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AProposRouteImport } from './routes/a-propos'
+import { Route as ConditionsGeneralesRouteImport } from './routes/conditions-generales'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ProduitsRouteImport } from './routes/produits'
+import { Route as ServicesRouteImport } from './routes/services'
 import { Route as ParfumsSlugRouteImport } from './routes/parfums.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -18,9 +23,34 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AProposRoute = AProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConditionsGeneralesRoute = ConditionsGeneralesRouteImport.update({
+  id: '/conditions-generales',
+  path: '/conditions-generales',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProduitsRoute = ProduitsRouteImport.update({
   id: '/produits',
   path: '/produits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ParfumsSlugRoute = ParfumsSlugRouteImport.update({
@@ -31,31 +61,76 @@ const ParfumsSlugRoute = ParfumsSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/conditions-generales': typeof ConditionsGeneralesRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/produits': typeof ProduitsRoute
+  '/services': typeof ServicesRoute
   '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/conditions-generales': typeof ConditionsGeneralesRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/produits': typeof ProduitsRoute
+  '/services': typeof ServicesRoute
   '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/conditions-generales': typeof ConditionsGeneralesRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/produits': typeof ProduitsRoute
+  '/services': typeof ServicesRoute
   '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/produits' | '/parfums/$slug'
+  fullPaths:
+    | '/'
+    | '/a-propos'
+    | '/conditions-generales'
+    | '/contact'
+    | '/faq'
+    | '/produits'
+    | '/services'
+    | '/parfums/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/produits' | '/parfums/$slug'
-  id: '__root__' | '/' | '/produits' | '/parfums/$slug'
+  to:
+    | '/'
+    | '/a-propos'
+    | '/conditions-generales'
+    | '/contact'
+    | '/faq'
+    | '/produits'
+    | '/services'
+    | '/parfums/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/a-propos'
+    | '/conditions-generales'
+    | '/contact'
+    | '/faq'
+    | '/produits'
+    | '/services'
+    | '/parfums/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AProposRoute: typeof AProposRoute
+  ConditionsGeneralesRoute: typeof ConditionsGeneralesRoute
+  ContactRoute: typeof ContactRoute
+  FaqRoute: typeof FaqRoute
   ProduitsRoute: typeof ProduitsRoute
+  ServicesRoute: typeof ServicesRoute
   ParfumsSlugRoute: typeof ParfumsSlugRoute
 }
 
@@ -68,11 +143,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/a-propos': {
+      id: '/a-propos'
+      path: '/a-propos'
+      fullPath: '/a-propos'
+      preLoaderRoute: typeof AProposRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conditions-generales': {
+      id: '/conditions-generales'
+      path: '/conditions-generales'
+      fullPath: '/conditions-generales'
+      preLoaderRoute: typeof ConditionsGeneralesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/produits': {
       id: '/produits'
       path: '/produits'
       fullPath: '/produits'
       preLoaderRoute: typeof ProduitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/parfums/$slug': {
@@ -87,7 +197,12 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AProposRoute: AProposRoute,
+  ConditionsGeneralesRoute: ConditionsGeneralesRoute,
+  ContactRoute: ContactRoute,
+  FaqRoute: FaqRoute,
   ProduitsRoute: ProduitsRoute,
+  ServicesRoute: ServicesRoute,
   ParfumsSlugRoute: ParfumsSlugRoute,
 }
 export const routeTree = rootRouteImport
