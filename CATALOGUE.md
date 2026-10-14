@@ -1,0 +1,31 @@
+# Mettre à jour le catalogue AMOUR
+
+Ouvrez **Lovable → Cloud → Database → products**. Cet espace est réservé aux membres autorisés du projet ; aucun visiteur du site ne peut modifier le catalogue.
+
+Pour chaque parfum réel, ajoutez une ligne ou modifiez une ligne existante :
+
+- `name` : nom vérifié du parfum.
+- `slug` : identifiant unique pour son adresse, par exemple le nom en minuscules séparé par des tirets.
+- `price_fcfa` : prix entier en FCFA, sans espaces. Laissez vide s’il n’est pas confirmé.
+- `volume_ml`, `description`, `notes`, `category` : informations vérifiées uniquement. Catégories autorisées : `homme`, `femme`, `unisexe`. Laissez vide si inconnu.
+- `image_url` : adresse HTTPS de la vraie photo du produit. Vous pouvez fournir les photos dans le chat pour les intégrer. `image_key` vaut `rose`, `gold` ou `red` uniquement pour les illustrations de démonstration.
+- `stock` : quantité réelle ; `0` pour indisponible ; vide si à confirmer.
+- `is_demo` : gardez activé pour les exemples ; désactivez uniquement pour un vrai produit vérifié, avec sa vraie photo.
+- `published` : activez pour rendre la ligne visible aux visiteurs.
+- `sort_order` : ordre d’affichage croissant.
+
+Enregistrez puis actualisez le site pour voir la modification. Les trois exemples fournis n’ont ni prix, ni contenance, ni notes inventés. Dépubliez-les lorsque les références réelles sont ajoutées.
+
+## Avant ouverture commerciale
+
+Fournir les photos, prix, noms et caractéristiques depuis des captures Instagram ou une liste validée. L’accès public automatisé à @amour_niger est bloqué par Instagram ; le site ne se synchronise pas automatiquement avec Instagram.
+
+Compléter l’identité juridique, les modalités de paiement, les frais et conditions de livraison, d’annulation et de retour. Ces informations ne sont pas inventées par le site.
+
+## Contact et commandes
+
+Le formulaire de contact prépare un message WhatsApp ; le client doit cliquer sur Envoyer dans WhatsApp. Aucun envoi d’e-mail ni enregistrement de message n’est simulé.
+
+Les demandes de commande sont adressées au numéro WhatsApp officiel. Pour un parfum réel, elles indiquent le nom, le prix affiché et la quantité sélectionnée. Les exemples de démonstration produisent uniquement une demande de renseignements sur le vrai catalogue.
+
+Aucun panier, paiement en ligne ou compte client n’est présenté comme opérationnel. Pour ajouter un paiement, il faudra choisir et connecter un prestataire compatible avec l’activité et les clients du Niger.
