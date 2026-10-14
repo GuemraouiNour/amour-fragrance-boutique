@@ -4,6 +4,7 @@
 - [x] Ajouter le premier vrai parfum : Sense Laverne, 85 000 F CFA, 75 ml, pour femme, avec sa photo officielle et ses notes verified.
 - [ ] Ajouter Absolu Elie Saab, Black Opium EDP, Beauté du Diable, Sospiro Muse et L’Homme Vetyver avec photos vérifiées et prix fournis, dont deux promotions.
 - [ ] Identifier « Safaran Indien » avec la propriétaire avant d’associer une photo.
+- [ ] Ajouter La Petite Robe Noire Guerlain 100 ml à 79 000 F CFA (ancien prix 110 000) et Roberto Cavalli Signature 100 ml à 65 000 F CFA, avec photos vérifiées.
 - [ ] Dépublier les trois exemples de démonstration dès que les références réelles sont suffisantes.
 - [x] Préparer les pages À propos, Services, Contact, FAQ, Conditions générales et les fiches parfums.
 - [x] Activer le catalogue persistant et sa mise à jour sécurisée via l’éditeur de données Lovable Cloud ; instructions dans CATALOGUE.md.
