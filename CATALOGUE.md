@@ -7,6 +7,7 @@ Pour chaque parfum réel, ajoutez une ligne ou modifiez une ligne existante :
 - `name` : nom vérifié du parfum.
 - `slug` : identifiant unique pour son adresse, par exemple le nom en minuscules séparé par des tirets.
 - `price_fcfa` : prix entier en FCFA, sans espaces. Laissez vide s’il n’est pas confirmé.
+- `previous_price_fcfa` : ancien prix vérifié, uniquement en promotion ; doit être supérieur au prix actuel. Les commandes WhatsApp utilisent toujours `price_fcfa`, le prix réduit.
 - `volume_ml`, `description`, `notes`, `category` : informations vérifiées uniquement. Catégories autorisées : `homme`, `femme`, `unisexe`. Laissez vide si inconnu.
 - `image_url` : adresse HTTPS de la vraie photo du produit. Vous pouvez fournir les photos dans le chat pour les intégrer. `image_key` vaut `rose`, `gold` ou `red` uniquement pour les illustrations de démonstration.
 

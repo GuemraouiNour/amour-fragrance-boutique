@@ -13,3 +13,5 @@
 - Store the public catalog in Cloud products, with anonymous published-row reads only and no browser writes; owners manage catalog rows through the authenticated Lovable Cloud data editor.
 - Keep commerce formatting, locale and WhatsApp URL construction in src/lib/amour.ts so future locales and verified product data share the same rules.
 - Demo rows never carry invented price, volume, category, stock or olfactory claims and use inquiry-only WhatsApp messages, preventing illustrative products from being sold as real inventory.
+
+- Store former promotional prices alongside current prices in the Cloud catalog; share price rendering across cards and details, and always order at the current price to prevent promotion discrepancies.
