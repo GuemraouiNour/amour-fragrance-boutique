@@ -2,7 +2,11 @@
 - [x] Créer l’accueil éditorial et le catalogue de démonstration sans prix inventés.
 - [x] Intégrer le lien officiel Instagram @amour_niger et vérifier l’accès public (bloqué par Instagram).
 - [x] Ajouter le premier vrai parfum : Sense Laverne, 85 000 F CFA, 75 ml, pour femme, avec sa photo officielle et ses notes verified.
-- [ ] Ajouter les autres parfums réels au fur et à mesure de la liste fournie (nom + prix) — en attente du reste de la liste du propriétaire.
+- [ ] Ajouter Absolu Elie Saab, Black Opium EDP, Beauté du Diable, Sospiro Muse et L’Homme Vetyver avec photos vérifiées et prix fournis, dont deux promotions.
+- [ ] Identifier « Safaran Indien » avec la propriétaire avant d’associer une photo.
+- [ ] Ajouter La Petite Robe Noire Guerlain 100 ml à 79 000 F CFA (ancien prix 110 000) et Roberto Cavalli Signature 100 ml à 65 000 F CFA, avec photos vérifiées.
+- [ ] Ajouter Roberto Cavalli Paradiso 75 ml à 57 000 F CFA avec sa photo vérifiée.
+- [ ] Ajouter Roberto Cavalli Nero Assoluto 75 ml à 58 000 F CFA avec sa photo vérifiée.
 - [ ] Dépublier les trois exemples de démonstration dès que les références réelles sont suffisantes.
 - [x] Préparer les pages À propos, Services, Contact, FAQ, Conditions générales et les fiches parfums.
 - [x] Activer le catalogue persistant et sa mise à jour sécurisée via l’éditeur de données Lovable Cloud ; instructions dans CATALOGUE.md.

@@ -24,6 +24,7 @@ export type Database = {
           is_demo: boolean
           name: string
           notes: string | null
+          previous_price_fcfa: number | null
           price_fcfa: number | null
           published: boolean
           slug: string
@@ -40,6 +41,7 @@ export type Database = {
           is_demo?: boolean
           name: string
           notes?: string | null
+          previous_price_fcfa?: number | null
           price_fcfa?: number | null
           published?: boolean
           slug: string
@@ -56,6 +58,7 @@ export type Database = {
           is_demo?: boolean
           name?: string
           notes?: string | null
+          previous_price_fcfa?: number | null
           price_fcfa?: number | null
           published?: boolean
           slug?: string
