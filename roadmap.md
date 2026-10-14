@@ -8,4 +8,4 @@
 - [x] Activer le catalogue persistant et sa mise à jour sécurisée via l’éditeur de données Lovable Cloud ; instructions dans CATALOGUE.md.
 - [x] Vérifier la recherche, les fiches, les liens WhatsApp et le formulaire de contact sur mobile et ordinateur ; 8 tests passent.
 - [x] Expliquer que la connexion demandée est celle d’un compte Instagram, pas le Wi-Fi, et recommander les captures sans partage de mot de passe.
-- [ ] Compléter les conditions commerciales avant ouverture — identité légale, paiement, frais et retours à fournir par le propriétaire.
+- [ ] Compléter les conditions commerciales avant ouverture — identité légale, paiement, frais et retours à fournir par le propriétaire.- [ ] Expliquer les étapes de publication, les détails et le coût avant de rendre le site public.
