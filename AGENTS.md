@@ -15,3 +15,4 @@
 - Demo rows never carry invented price, volume, category, stock or olfactory claims and use inquiry-only WhatsApp messages, preventing illustrative products from being sold as real inventory.
 
 - Store former promotional prices alongside current prices in the Cloud catalog; share price rendering across cards and details, and always order at the current price to prevent promotion discrepancies.
+- Keep imported catalog-photo CDN pointers in src/assets/catalog and reference their URLs from catalog rows so media remains project-hosted rather than hotlinked.
