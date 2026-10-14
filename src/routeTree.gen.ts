@@ -10,33 +10,53 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ProduitsRouteImport } from './routes/produits'
+import { Route as ParfumsSlugRouteImport } from './routes/parfums.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProduitsRoute = ProduitsRouteImport.update({
+  id: '/produits',
+  path: '/produits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ParfumsSlugRoute = ParfumsSlugRouteImport.update({
+  id: '/parfums/$slug',
+  path: '/parfums/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/produits': typeof ProduitsRoute
+  '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/produits': typeof ProduitsRoute
+  '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/produits': typeof ProduitsRoute
+  '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/produits' | '/parfums/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/produits' | '/parfums/$slug'
+  id: '__root__' | '/' | '/produits' | '/parfums/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ProduitsRoute: typeof ProduitsRoute
+  ParfumsSlugRoute: typeof ParfumsSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +68,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/produits': {
+      id: '/produits'
+      path: '/produits'
+      fullPath: '/produits'
+      preLoaderRoute: typeof ProduitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/parfums/$slug': {
+      id: '/parfums/$slug'
+      path: '/parfums/$slug'
+      fullPath: '/parfums/$slug'
+      preLoaderRoute: typeof ParfumsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ProduitsRoute: ProduitsRoute,
+  ParfumsSlugRoute: ParfumsSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
