@@ -16,3 +16,5 @@
 
 - Store former promotional prices alongside current prices in the Cloud catalog; share price rendering across cards and details, and always order at the current price to prevent promotion discrepancies.
 - Keep imported catalog-photo CDN pointers in src/assets/catalog and reference their URLs from catalog rows so media remains project-hosted rather than hotlinked.
+- Guest orders use a validated POST server function and an atomic service-role-only database function to verify published real inventory and current prices, persist private orders, and deduplicate retries; no public order reads or browser writes are permitted.
+- On-site orders are requests pending manual confirmation; owners process them in the Lovable Cloud data editor, with no simulated payment, automatic notification, or stock reservation.
