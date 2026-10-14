@@ -8,7 +8,9 @@
 - [x] Ajouter Roberto Cavalli Paradiso 75 ml à 57 000 F CFA avec sa photo vérifiée.
 - [x] Ajouter Roberto Cavalli Nero Assoluto 75 ml à 58 000 F CFA avec sa photo vérifiée.
 - [x] Confirmer dans l’aperçu que les nouveaux parfums sont visibles après enregistrement.
-- [ ] Masquer les trois exemples de démonstration — attendre l’accord de la propriétaire ; conservés en fin de catalogue.
+- [ ] Masquer les trois exemples de démonstration à la demande de la propriétaire.
+- [ ] Ajouter la commande sur le site, enregistrée de manière privée, en conservant WhatsApp.
+- [ ] Tester une commande réelle de vérification et les prix promotionnels, puis supprimer la commande de test.
 - [x] Préparer les pages À propos, Services, Contact, FAQ, Conditions générales et les fiches parfums.
 - [x] Activer le catalogue persistant et sa mise à jour sécurisée via l’éditeur de données Lovable Cloud ; instructions dans CATALOGUE.md.
 - [x] Vérifier la recherche, les fiches, les liens WhatsApp et le formulaire de contact sur mobile et ordinateur ; 11 tests passent ; les dix nouveaux parfums, les trois promotions et une commande Nero Assoluto de quantité 2 sont vérifiés.
