@@ -8,3 +8,8 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep public pages as French TanStack leaf routes with unique metadata, using the shared shell and semantic global design system so navigation and styling stay consistent.
+- Store the public catalog in Cloud products, with anonymous published-row reads only and no browser writes; owners manage catalog rows through the authenticated Lovable Cloud data editor.
+- Keep commerce formatting, locale and WhatsApp URL construction in src/lib/amour.ts so future locales and verified product data share the same rules.
+- Demo rows never carry invented price, volume, category, stock or olfactory claims and use inquiry-only WhatsApp messages, preventing illustrative products from being sold as real inventory.
