@@ -1,0 +1,3 @@
+ALTER TABLE public.products ADD COLUMN previous_price_fcfa integer;
+ALTER TABLE public.products ADD CONSTRAINT products_previous_price_valid CHECK (previous_price_fcfa IS NULL OR (price_fcfa IS NOT NULL AND previous_price_fcfa > price_fcfa AND price_fcfa > 0));
+COMMENT ON COLUMN public.products.previous_price_fcfa IS 'Owner-provided former price in FCFA, only set for a verified reduction; price_fcfa remains the current order price.';
