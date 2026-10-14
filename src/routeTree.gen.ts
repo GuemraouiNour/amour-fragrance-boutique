@@ -16,6 +16,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ProduitsRouteImport } from './routes/produits'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as CommanderSlugRouteImport } from './routes/commander.$slug'
 import { Route as ParfumsSlugRouteImport } from './routes/parfums.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -53,6 +54,11 @@ const ServicesRoute = ServicesRouteImport.update({
   path: '/services',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CommanderSlugRoute = CommanderSlugRouteImport.update({
+  id: '/commander/$slug',
+  path: '/commander/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ParfumsSlugRoute = ParfumsSlugRouteImport.update({
   id: '/parfums/$slug',
   path: '/parfums/$slug',
@@ -67,6 +73,7 @@ export interface FileRoutesByFullPath {
   '/faq': typeof FaqRoute
   '/produits': typeof ProduitsRoute
   '/services': typeof ServicesRoute
+  '/commander/$slug': typeof CommanderSlugRoute
   '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRoutesByTo {
@@ -77,6 +84,7 @@ export interface FileRoutesByTo {
   '/faq': typeof FaqRoute
   '/produits': typeof ProduitsRoute
   '/services': typeof ServicesRoute
+  '/commander/$slug': typeof CommanderSlugRoute
   '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRoutesById {
@@ -88,6 +96,7 @@ export interface FileRoutesById {
   '/faq': typeof FaqRoute
   '/produits': typeof ProduitsRoute
   '/services': typeof ServicesRoute
+  '/commander/$slug': typeof CommanderSlugRoute
   '/parfums/$slug': typeof ParfumsSlugRoute
 }
 export interface FileRouteTypes {
@@ -100,6 +109,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/produits'
     | '/services'
+    | '/commander/$slug'
     | '/parfums/$slug'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -110,6 +120,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/produits'
     | '/services'
+    | '/commander/$slug'
     | '/parfums/$slug'
   id:
     | '__root__'
@@ -120,6 +131,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/produits'
     | '/services'
+    | '/commander/$slug'
     | '/parfums/$slug'
   fileRoutesById: FileRoutesById
 }
@@ -131,6 +143,7 @@ export interface RootRouteChildren {
   FaqRoute: typeof FaqRoute
   ProduitsRoute: typeof ProduitsRoute
   ServicesRoute: typeof ServicesRoute
+  CommanderSlugRoute: typeof CommanderSlugRoute
   ParfumsSlugRoute: typeof ParfumsSlugRoute
 }
 
@@ -185,6 +198,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/commander/$slug': {
+      id: '/commander/$slug'
+      path: '/commander/$slug'
+      fullPath: '/commander/$slug'
+      preLoaderRoute: typeof CommanderSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/parfums/$slug': {
       id: '/parfums/$slug'
       path: '/parfums/$slug'
@@ -203,6 +223,7 @@ const rootRouteChildren: RootRouteChildren = {
   FaqRoute: FaqRoute,
   ProduitsRoute: ProduitsRoute,
   ServicesRoute: ServicesRoute,
+  CommanderSlugRoute: CommanderSlugRoute,
   ParfumsSlugRoute: ParfumsSlugRoute,
 }
 export const routeTree = rootRouteImport
