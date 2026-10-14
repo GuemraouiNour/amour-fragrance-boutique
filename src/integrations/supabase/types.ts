@@ -14,7 +14,57 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      products: {
+        Row: {
+          category: string | null
+          description: string | null
+          id: string
+          image_key: string
+          image_url: string | null
+          is_demo: boolean
+          name: string
+          notes: string | null
+          price_fcfa: number | null
+          published: boolean
+          slug: string
+          sort_order: number
+          stock: number | null
+          volume_ml: number | null
+        }
+        Insert: {
+          category?: string | null
+          description?: string | null
+          id?: string
+          image_key?: string
+          image_url?: string | null
+          is_demo?: boolean
+          name: string
+          notes?: string | null
+          price_fcfa?: number | null
+          published?: boolean
+          slug: string
+          sort_order?: number
+          stock?: number | null
+          volume_ml?: number | null
+        }
+        Update: {
+          category?: string | null
+          description?: string | null
+          id?: string
+          image_key?: string
+          image_url?: string | null
+          is_demo?: boolean
+          name?: string
+          notes?: string | null
+          price_fcfa?: number | null
+          published?: boolean
+          slug?: string
+          sort_order?: number
+          stock?: number | null
+          volume_ml?: number | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
