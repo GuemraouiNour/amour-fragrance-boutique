@@ -14,6 +14,65 @@ export type Database = {
   }
   public: {
     Tables: {
+      orders: {
+        Row: {
+          address: string
+          city: string
+          created_at: string
+          customer_name: string
+          id: string
+          note: string
+          phone: string
+          product_id: string
+          product_name: string
+          quantity: number
+          reference: string
+          status: string
+          total_fcfa: number
+          unit_price_fcfa: number
+        }
+        Insert: {
+          address: string
+          city: string
+          created_at?: string
+          customer_name: string
+          id?: string
+          note?: string
+          phone: string
+          product_id: string
+          product_name: string
+          quantity: number
+          reference: string
+          status?: string
+          total_fcfa: number
+          unit_price_fcfa: number
+        }
+        Update: {
+          address?: string
+          city?: string
+          created_at?: string
+          customer_name?: string
+          id?: string
+          note?: string
+          phone?: string
+          product_id?: string
+          product_name?: string
+          quantity?: number
+          reference?: string
+          status?: string
+          total_fcfa?: number
+          unit_price_fcfa?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "orders_product_id_fkey"
+            columns: ["product_id"]
+            isOneToOne: false
+            referencedRelation: "products"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       products: {
         Row: {
           category: string | null
@@ -73,7 +132,20 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      submit_site_order: {
+        Args: {
+          p_address: string
+          p_city: string
+          p_expected_price: number
+          p_id: string
+          p_name: string
+          p_note: string
+          p_phone: string
+          p_product_id: string
+          p_quantity: number
+        }
+        Returns: Json
+      }
     }
     Enums: {
       [_ in never]: never
