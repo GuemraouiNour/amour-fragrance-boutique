@@ -7,6 +7,7 @@
 - [ ] Ajouter La Petite Robe Noire Guerlain 100 ml à 79 000 F CFA (ancien prix 110 000) et Roberto Cavalli Signature 100 ml à 65 000 F CFA, avec photos vérifiées.
 - [ ] Ajouter Roberto Cavalli Paradiso 75 ml à 57 000 F CFA avec sa photo vérifiée.
 - [ ] Ajouter Roberto Cavalli Nero Assoluto 75 ml à 58 000 F CFA avec sa photo vérifiée.
+- [ ] Confirmer dans l’aperçu que les nouveaux parfums sont visibles après enregistrement.
 - [ ] Dépublier les trois exemples de démonstration dès que les références réelles sont suffisantes.
 - [x] Préparer les pages À propos, Services, Contact, FAQ, Conditions générales et les fiches parfums.
 - [x] Activer le catalogue persistant et sa mise à jour sécurisée via l’éditeur de données Lovable Cloud ; instructions dans CATALOGUE.md.
