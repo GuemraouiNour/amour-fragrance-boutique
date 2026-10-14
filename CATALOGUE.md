@@ -32,3 +32,11 @@ Le formulaire de contact prépare un message WhatsApp ; le client doit cliquer s
 Les demandes de commande sont adressées au numéro WhatsApp officiel. Pour un parfum réel, elles indiquent le nom, le prix affiché et la quantité sélectionnée. Les exemples de démonstration produisent uniquement une demande de renseignements sur le vrai catalogue.
 
 Aucun panier, paiement en ligne ou compte client n’est présenté comme opérationnel. Pour ajouter un paiement, il faudra choisir et connecter un prestataire compatible avec l’activité et les clients du Niger.
+
+## Photos ajoutées le 14 octobre 2026
+
+Les dix nouveaux parfums et prix fournis sont enregistrés, avec les promotions confirmées. Les contenances absentes de la liste restent vides, les stocks restent à confirmer.
+
+Sources des visuels provisoires : Elie Saab (Le Parfum Absolu), Escentual (Black Opium EDP), Reef Perfumes France (Reef 33), Liquides Imaginaires (Beauté du Diable), Riah (Muse au marquage Sospiro), Pharmacie Cap3000 (L’Homme Vetyver), Allbeauty (La Petite Robe Noire EDP 100 ml), Scent Warehouse (Signature 100 ml), Roberto Cavalli (Paradiso et Nero Assoluto 75 ml). Les photos sont hébergées dans le projet ; leurs sources ne constituent pas une autorisation commerciale.
+
+Les trois exemples restent visibles en fin de catalogue tant que leur masquage n’a pas été demandé. Aucun lancement de publication n’a été effectué.
