@@ -24,6 +24,12 @@ describe('AMOUR commerce rules',()=>{
   const text=new URL(orderLink(product,2)).searchParams.get('text');
   expect(text).toContain('175 000 FCFA'); expect(text).not.toContain('225 000'); expect(text).toContain('Quantité : 2');
  });
+ it('uses 79000 FCFA for Guerlain EDP orders, not the former 110000',()=>{
+  const product={...p,name:'La Petite Robe Noire — Guerlain',price_fcfa:79000,previous_price_fcfa:110000,volume_ml:100};
+  expect(previousPrice(product)).toBe(110000);
+  const text=new URL(orderLink(product,1)).searchParams.get('text');
+  expect(text).toContain('79 000 FCFA'); expect(text).not.toContain('110 000');
+ });
  it('never presents a non-reduction as a promotion',()=>{
   expect(previousPrice({...p,previous_price_fcfa:20000})).toBeNull();
   expect(previousPrice({...p,previous_price_fcfa:25000})).toBeNull();
