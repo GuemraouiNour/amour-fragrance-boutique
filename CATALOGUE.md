@@ -40,3 +40,9 @@ Les dix nouveaux parfums et prix fournis sont enregistrés, avec les promotions 
 Sources des visuels provisoires : Elie Saab (Le Parfum Absolu), Escentual (Black Opium EDP), Reef Perfumes France (Reef 33), Liquides Imaginaires (Beauté du Diable), Riah (Muse au marquage Sospiro), Pharmacie Cap3000 (L’Homme Vetyver), Allbeauty (La Petite Robe Noire EDP 100 ml), Scent Warehouse (Signature 100 ml), Roberto Cavalli (Paradiso et Nero Assoluto 75 ml). Les photos sont hébergées dans le projet ; leurs sources ne constituent pas une autorisation commerciale.
 
 Les trois exemples restent visibles en fin de catalogue tant que leur masquage n’a pas été demandé. Aucun lancement de publication n’a été effectué.
+
+## Parfums ajoutés le 17 octobre 2026
+
+Treize parfums ajoutés d’après la liste fournie (Secret The Woods Collection, Crazy in Love et The One and Only Majouri, All of Me Narciso Rodriguez, Éclat de Rose Atelier Versace, Brit et Weekend Burberry, Artisan Blu John Varvatos, Missoni Pour Homme, Dirty English Juicy Couture, Arrogate Addict Assaf, Bois d’Ambre Karl Lagerfeld, Myself). Aucun prix n’était fourni : ils affichent « Prix à confirmer » et ne sont pas commandables sur le site tant que le prix n’est pas saisi. « Myself » : marque à confirmer (peut-être MYSLF d’Yves Saint Laurent). Éclat de Rose et Myself utilisent encore une illustration en attendant une photo vérifiée.
+
+Sources des visuels provisoires : thewoodscollection.com, majouri.com, narcisorodriguezparfums.com, burberry.com, directcosmetics.com, clearchemist.co.uk, eshop.lungfung.hk, feelingsexy.com.au, assaf.eg, arena.pl. Photos hébergées dans le projet ; propriété de leurs auteurs, à remplacer par vos propres photos.
