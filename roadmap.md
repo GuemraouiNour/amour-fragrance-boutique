@@ -18,3 +18,4 @@
 - [ ] Compléter les conditions commerciales avant ouverture — identité légale, paiement, frais et retours à fournir par le propriétaire.
 - [x] Expliquer les étapes de publication, les détails et le coût avant de rendre le site public.
 - [x] Respecter l’interdiction de publier sans demande explicite ; le site reste non publié.
+- [ ] Ajouter les 13 parfums du fichier (17 oct. 2026) : lignes insérées sans prix (à confirmer par la propriétaire) ; photos en cours de recherche puis hébergement projet ; « Myself » : marque à confirmer.
