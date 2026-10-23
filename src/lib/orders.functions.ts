@@ -22,7 +22,8 @@ export const submitOrder = createServerFn({ method: 'POST' })
       unavailable: 'Ce parfum ou cette quantité n’est plus disponible. Consultez le catalogue.',
       price_changed: 'Le prix de ce parfum a changé. Actualisez la page avant de commander.',
     };
-    if (typeof result.error === 'string') return { error: messages[result.error] ?? messages.invalid };
-    if (typeof result.reference !== 'string' || typeof result.total !== 'number') return { error: messages.invalid };
-    return { reference: result.reference, total: result.total };
+    const row = result as Record<string, unknown>;
+    if (typeof row['error'] === 'string') return { error: messages[row['error'] as string] ?? messages['invalid'] };
+    if (typeof row['reference'] !== 'string' || typeof row['total'] !== 'number') return { error: messages['invalid'] };
+    return { reference: row['reference'] as string, total: row['total'] as number };
   });

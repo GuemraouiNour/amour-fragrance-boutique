@@ -10,7 +10,7 @@ import { submitOrder } from '@/lib/orders.functions';
 import { productImage } from '@/components/amour/product-card';
 
 export const Route = createFileRoute('/commander/$slug')({
-  validateSearch: (search: Record<string, unknown>) => ({ quantity: Math.min(99, Math.max(1, Math.floor(Number(search.quantity) || 1))) }),
+  validateSearch: (search: Record<string, unknown>) => ({ quantity: Math.min(99, Math.max(1, Math.floor(Number(search['quantity']) || 1))) }),
   loader: async ({ context, params }) => {
     const products = await context.queryClient.ensureQueryData(catalogQuery);
     const product = products.find(p => p.slug === params.slug);
