@@ -8,7 +8,8 @@ Pour chaque parfum réel, ajoutez une ligne ou modifiez une ligne existante :
 - `slug` : identifiant unique pour son adresse, par exemple le nom en minuscules séparé par des tirets.
 - `price_fcfa` : prix entier en FCFA, sans espaces. Laissez vide s’il n’est pas confirmé.
 - `previous_price_fcfa` : ancien prix vérifié, uniquement en promotion ; doit être supérieur au prix actuel. Les commandes WhatsApp utilisent toujours `price_fcfa`, le prix réduit.
-- `volume_ml`, `description`, `notes`, `category` : informations vérifiées uniquement. Catégories autorisées : `homme`, `femme`, `unisexe`. Laissez vide si inconnu.
+- `notes` : notes olfactives, une ligne par étage, ex. « Tête : bergamote » puis « Cœur : rose » puis « Fond : musc » (ou séparées par « ; »).
+- `volume_ml`, `description`, `category` : informations vérifiées uniquement. Catégories autorisées : `homme`, `femme`, `unisexe`. Laissez vide si inconnu.
 - `image_url` : adresse HTTPS de la vraie photo du produit. Vous pouvez fournir les photos dans le chat pour les intégrer. `image_key` vaut `rose`, `gold` ou `red` uniquement pour les illustrations de démonstration.
 
 Quand une photo est reprise d’un site de la marque ou d’un revendeur (par exemple la photo officielle de Sense Laverne, reprise du site Laverne), elle reste la propriété de son auteur : utilisez-la comme visuel provisoire et remplacez-la par vos propres photos ou par une autorisation écrite du fournisseur.
