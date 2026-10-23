@@ -1,0 +1,3 @@
+INSERT INTO public.products (slug, name, price_fcfa, volume_ml, category, image_url, image_key, is_demo, published, sort_order)
+VALUES ('cristobal-pour-homme', 'Cristobal Pour Homme', NULL, 30, 'homme', '/__l5e/assets-v1/203c391a-f5a1-4c3a-a53e-e2a6cb5408c2/cristobal-pour-homme.png', 'rose', false, true, (SELECT COALESCE(MAX(sort_order), 0) + 1 FROM public.products WHERE is_demo = false))
+ON CONFLICT (slug) DO UPDATE SET image_url = EXCLUDED.image_url, volume_ml = EXCLUDED.volume_ml, category = EXCLUDED.category, is_demo = false, published = true;
