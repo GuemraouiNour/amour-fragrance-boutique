@@ -35,6 +35,8 @@ Aucun panier, paiement en ligne ou compte client n’est présenté comme opéra
 
 ## Photos ajoutées le 14 octobre 2026
 
+Cristobal Pour Homme (Balenciaga) a été ajouté le 23 octobre 2026 avec la photo fournie par la propriétaire, hébergée dans le projet : 30 ml, catégorie homme, prix à confirmer — il ne sera commandable tant que le prix n'est pas saisi.
+
 Les dix nouveaux parfums et prix fournis sont enregistrés, avec les promotions confirmées. Les contenances absentes de la liste restent vides, les stocks restent à confirmer.
 
 Sources des visuels provisoires : Elie Saab (Le Parfum Absolu), Escentual (Black Opium EDP), Reef Perfumes France (Reef 33), Liquides Imaginaires (Beauté du Diable), Riah (Muse au marquage Sospiro), Pharmacie Cap3000 (L’Homme Vetyver), Allbeauty (La Petite Robe Noire EDP 100 ml), Scent Warehouse (Signature 100 ml), Roberto Cavalli (Paradiso et Nero Assoluto 75 ml). Les photos sont hébergées dans le projet ; leurs sources ne constituent pas une autorisation commerciale.
