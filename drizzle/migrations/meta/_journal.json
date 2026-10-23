@@ -29,6 +29,13 @@
       "when": 1792754499593,
       "tag": "0003_add_cristobal_pour_homme",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1792763329929,
+      "tag": "0004_optional_previous_price",
+      "breakpoints": true
     }
   ]
 }
