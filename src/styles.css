@@ -80,3 +80,5 @@
 .order-receipt h1 { font-size:46px; }
 .order-receipt>p { color:var(--muted-foreground); }
 @media(max-width:760px) { .checkout-layout { grid-template-columns:minmax(0,1fr); gap:36px; }.checkout-heading,.order-receipt h1 { font-size:38px; }.checkout-product h2 { font-size:27px; }.checkout-product { gap:14px; }.site-order-button { font-size:10px; gap:6px; }.order-totals>div { flex-wrap:wrap; }.order-totals dd { text-align:left; } }
+.card-notes{margin:8px 0 0;display:grid;gap:3px;font-size:11px;line-height:1.45;color:var(--muted-foreground)}.card-notes>div{display:flex;gap:6px}.card-notes dt{color:var(--primary);font-weight:500;min-width:38px}.card-notes dd{margin:0}.detail-notes{font-size:14px;margin:14px 0}
+@media(max-width:760px){.card-notes{font-size:9px}.card-notes dt{min-width:30px}}
