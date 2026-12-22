@@ -31,6 +31,7 @@ export type Database = {
           total_fcfa: number
           unit_price_fcfa: number
         }
+        ComputedFields: never
         Insert: {
           address: string
           city: string
@@ -91,6 +92,7 @@ export type Database = {
           stock: number | null
           volume_ml: number | null
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           description?: string | null
