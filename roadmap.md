@@ -1,4 +1,6 @@
 # AMOUR
+- [x] Configure Vercel's server adapter; verify generated server routing, collection navigation, product refreshes and order-page entry locally (22 tests pass; no order submitted).
+- [ ] Confirm the external Vercel deployment — waiting for its URL and the owner's redeployment with public server connection variables.
 - [x] Créer l’accueil éditorial et le catalogue de démonstration sans prix inventés.
 - [x] Intégrer le lien officiel Instagram @amour_niger et vérifier l’accès public (bloqué par Instagram).
 - [x] Ajouter le premier vrai parfum : Sense Laverne, 85 000 F CFA, 75 ml, pour femme, avec sa photo officielle et ses notes verified.

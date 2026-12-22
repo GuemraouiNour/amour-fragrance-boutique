@@ -18,3 +18,4 @@
 - Keep imported catalog-photo CDN pointers in src/assets/catalog and reference their URLs from catalog rows so media remains project-hosted rather than hotlinked.
 - Guest orders use a validated POST server function and an atomic service-role-only database function to verify published real inventory and current prices, persist private orders, and deduplicate retries; no public order reads or browser writes are permitted.
 - On-site orders are requests pending manual confirmation; owners process them in the Lovable Cloud data editor, with no simulated payment, automatic notification, or stock reservation.
+- On Vercel, use Nitro's server adapter and generated Build Output API routing, never an index.html fallback; catalog loaders require server-side public connection variables as well as browser values.
