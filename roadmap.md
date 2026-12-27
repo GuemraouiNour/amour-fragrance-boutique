@@ -1,4 +1,7 @@
 # AMOUR
+- [ ] Ajouter la photo de Cristobal et les accords fournis au défilement, sans modifier le catalogue.
+- [ ] Animer l’accueil : couple puis Sense toutes les cinq secondes, ingrédients flottants et commandes de pause ; vérifier sur ordinateur et téléphone.
+- [x] Sélection confirmée par la propriétaire : Sense by Laverne.
 - [x] Configure Vercel's server adapter; verify generated server routing, collection navigation, product refreshes and order-page entry locally (22 tests pass; no order submitted).
 - [ ] Restore catalog loading on amour-fragrance-boutique.vercel.app — live homepage returns 200; /produits and /parfums/black-opium return 500 with the catalog error, while Lovable Cloud is healthy. Waiting for the owner's Vercel function error log to identify the connection failure; route requests already reach TanStack.
 - [x] Créer l’accueil éditorial et le catalogue de démonstration sans prix inventés.
